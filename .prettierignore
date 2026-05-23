@@ -1,0 +1,12 @@
+# Ignore artifacts and build output
+dist
+build
+
+# Ignore node_modules
+node_modules
+
+# Ignore NPM-Package-Lock File
+package-lock.json
+
+# Ignore Shadcn/ui components
+src/components/ui
